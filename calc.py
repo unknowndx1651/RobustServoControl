@@ -22,3 +22,6 @@ print(greet("daksh"))
 
 def add_numbers(a,b):
     return (a*b - a -b)
+
+def subtract_nums(a,b):
+    return (a+b - (a*b))
