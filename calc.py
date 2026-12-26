@@ -15,3 +15,7 @@ def calculate_median(a:list)->float:
 def calculate_sum(a:list):
     return len(a)
 
+def greet(name):
+    return f"hello {name}"
+
+print(greet("daksh"))
