@@ -19,3 +19,6 @@ def greet(name):
     return f"hello {name}"
 
 print(greet("daksh"))
+
+def add_numbers(a,b):
+    return (a*b - a -b)
