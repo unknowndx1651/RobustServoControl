@@ -8,6 +8,9 @@ def calc_avg(list):
     return sum/size
 
 
+def calculate_median(a:list)->float:
+    siz = len(a)
+    return a[siz/2]
 
 
 
