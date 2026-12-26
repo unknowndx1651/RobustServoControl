@@ -12,5 +12,6 @@ def calculate_median(a:list)->float:
     siz = len(a)
     return a[siz/2]
 
-
+def calculate_sum(a:list):
+    return len(a)
 
